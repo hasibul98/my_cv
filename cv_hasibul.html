@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Curriculum Vitae — Md. Hasibul Hossain Emon</title>
+    <style>
+      :root {
+        --bg: #f6f8fa;
+        --card: #ffffff;
+        --accent: #0b74de;
+        --muted: #6b7280;
+        --dark: #111827;
+        --maxw: 900px;
+        font-family:
+          Inter,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          "Helvetica Neue",
+          Arial;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: var(--bg);
+        color: var(--dark);
+      }
+      .wrap {
+        max-width: var(--maxw);
+        margin: 28px auto;
+        padding: 24px;
+      }
+      .card {
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: 280px 1fr;
+      }
+      .profile {
+        padding: 28px;
+        background: linear-gradient(
+          180deg,
+          rgba(11, 116, 222, 0.06),
+          transparent
+        );
+      }
+      .photo {
+        width: 120px;
+        height: 120px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--accent), #8ec5ff);
+        display: block;
+        margin: 0 auto 16px;
+      }
+      .name {
+        font-size: 20px;
+        font-weight: 700;
+        text-align: center;
+      }
+      .title {
+        font-size: 13px;
+        color: var(--muted);
+        text-align: center;
+        margin-top: 6px;
+      }
+      .contact {
+        margin-top: 18px;
+        font-size: 13px;
+        line-height: 1.6;
+      }
+      .contact a {
+        color: var(--dark);
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .contact a svg {
+        width: 16px;
+        height: 16px;
+        fill: var(--accent);
+      }
+      .section {
+        margin-top: 20px;
+      }
+      .section h3 {
+        font-size: 13px;
+        margin: 0 0 10px 0;
+        letter-spacing: 0.6px;
+        color: var(--accent);
+      }
+      .skill {
+        display: flex;
+        flex-direction: column;
+        margin: 8px 0;
+      }
+      .skill .bar {
+        height: 8px;
+        background: #e6eefc;
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .skill .bar > span {
+        display: block;
+        height: 100%;
+        background: var(--accent);
+        border-radius: 999px;
+      }
+      .content {
+        padding: 28px;
+      }
+      .summary {
+        font-size: 14px;
+        color: #374151;
+        line-height: 1.5;
+      }
+      .job {
+        margin-bottom: 16px;
+      }
+      .job h4 {
+        margin: 0;
+        font-size: 15px;
+      }
+      .job .meta {
+        font-size: 13px;
+        color: var(--muted);
+        margin: 6px 0;
+      }
+      .job p {
+        margin: 8px 0 0 0;
+        color: #374151;
+      }
+      .bullets {
+        margin: 8px 0 0 0;
+        padding-left: 18px;
+      }
+      @media (max-width: 880px) {
+        .card {
+          grid-template-columns: 1fr;
+        }
+        .profile {
+          display: flex;
+          gap: 18px;
+          align-items: center;
+        }
+        .photo {
+          margin: 0;
+          border-radius: 10px;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+        }
+        .wrap {
+          margin: 0;
+          padding: 0;
+        }
+        .card {
+          box-shadow: none;
+          border-radius: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <aside class="profile">
+          <div style="text-align: center; width: 100%">
+            <div class="photo" aria-hidden="true">
+              <img
+                src="./hasibulhossainemon.jpg"
+                alt="Md. Hasibul Hossain Emon"
+                style="
+                  width: 120px;
+                  height: 120px;
+                  border-radius: 12px;
+                  object-fit: cover;
+                "
+              />
+            </div>
+            <div class="name">Md. Hasibul Hossain Emon</div>
+            <div class="title">
+              Frontend Web Developer &amp; MS Office Expert
+            </div>
+          </div>
+          <div class="contact">
+            <strong>Contact</strong>
+            <div
+              style="
+                margin-top: 8px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+              "
+            >
+              <a href="tel:+8801731415798">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.21 11.36 11.36 0 003.56.57 1 1 0 011 1v3.59a1 1 0 01-1 1A17 17 0 013 6a1 1 0 011-1h3.6a1 1 0 011 1 11.36 11.36 0 00.56 3.57 1 1 0 01-.21 1.11l-2.23 2.21z"
+                  />
+                </svg>
+                +880-1731415798
+              </a>
+              <a href="mailto:hasibulhossain157@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 2v.01L12 13 4 6.01V6h16zM4 18v-9l8 7 8-7v9H4z"
+                  />
+                </svg>
+                hasibulhossain157@gmail.com
+              </a>
+              <a
+                href="https://github.com/hasibul98"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.582 0-.288-.01-1.05-.015-2.06-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.73.082-.73 1.205.085 1.84 1.236 1.84 1.236 1.07 1.834 2.805 1.304 3.49.997.108-.775.42-1.305.763-1.605-2.665-.3-5.466-1.335-5.466-5.932 0-1.31.465-2.38 1.235-3.22-.125-.303-.535-1.524.115-3.176 0 0 1.005-.322 3.3 1.23a11.49 11.49 0 013.003-.404c1.02.004 2.045.137 3.003.404 2.29-1.552 3.29-1.23 3.29-1.23.655 1.653.245 2.874.12 3.176.77.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.628-5.475 5.922.43.372.815 1.102.815 2.222 0 1.606-.015 2.9-.015 3.293 0 .32.215.7.825.58C20.565 21.795 24 17.3 24 12c0-6.63-5.373-12-12-12z"
+                  />
+                </svg>
+                github.com/hasibul98
+              </a>
+            </div>
+          </div>
+          <div class="section">
+            <h3>Skills</h3>
+            <div class="skill">
+              <div style="font-size: 13px">HTML &amp; CSS</div>
+              <div class="bar" style="margin-top: 6px">
+                <span style="width: 95%"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div style="font-size: 13px">JavaScript (ES6+)</div>
+              <div class="bar" style="margin-top: 6px">
+                <span style="width: 85%"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div style="font-size: 13px">React</div>
+              <div class="bar" style="margin-top: 6px">
+                <span style="width: 80%"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div style="font-size: 13px">Node.js</div>
+              <div class="bar" style="margin-top: 6px">
+                <span style="width: 60%"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div style="font-size: 13px">MS Word</div>
+              <div class="bar" style="margin-top: 6px">
+                <span style="width: 90%"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div style="font-size: 13px">MS Excel</div>
+              <div class="bar" style="margin-top: 6px">
+                <span style="width: 85%"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div style="font-size: 13px">MS PowerPoint</div>
+              <div class="bar" style="margin-top: 6px">
+                <span style="width: 88%"></span>
+              </div>
+            </div>
+          </div>
+          <div class="section">
+            <h3>Languages</h3>
+            <div style="font-size: 13px">
+              Bengali (Native)<br />English (Fluent)
+            </div>
+          </div>
+          <div class="section" style="margin-top: auto">
+            <h3>Hobbies</h3>
+            <div style="font-size: 13px">
+              Web development, Blogging, Photography
+            </div>
+          </div>
+        </aside>
+        <main class="content">
+          <div class="summary">
+            <strong>Professional Summary</strong>
+            <p>
+              Experienced frontend developer with 2+ years crafting responsive,
+              accessible, and user-centric web applications using HTML, CSS,
+              JavaScript, and React. Skilled in writing clean, maintainable code
+              with a strong focus on performance and user experience. Proficient
+              in Microsoft Office (Word, Excel, PowerPoint) and recognized for
+              fast, accurate typing skills that enhance documentation
+              efficiency. Dedicated to continuous learning, teamwork, and
+              delivering high-quality digital solutions.
+            </p>
+          </div>
+          <div style="margin-top: 20px">
+            <h3 style="color: var(--accent); margin-bottom: 12px">
+              Experience
+            </h3>
+            <div class="job">
+              <h4>Frontend Developer — Freelance</h4>
+              <div class="meta">2023 — Present</div>
+              <ul class="bullets">
+                <li>
+                  Designed and developed responsive websites using modern
+                  frontend technologies like React, HTML, CSS, and JavaScript.
+                </li>
+                <li>
+                  Ensured accessibility and optimized performance for better
+                  user experience.
+                </li>
+              </ul>
+            </div>
+            <div class="job">
+              <h4>Frontend Developer — Another Company</h4>
+              <div class="meta">Jun 2019 — Dec 2021</div>
+              <ul class="bullets">
+                <li>
+                  Developed responsive UI components integrated with RESTful
+                  APIs.
+                </li>
+                <li>
+                  Led migration from class components to React hooks and context
+                  API.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div style="margin-top: 16px">
+            <h3 style="color: var(--accent); margin-bottom: 12px">Education</h3>
+            <div class="job">
+              <h4>HSC (Commerce)</h4>
+              <div class="meta">
+                Armed Police Battalion Public School & college Bogra
+              </div>
+              <div class="meta">Bogra — 2021</div>
+            </div>
+            <div class="job">
+              <h4>BBA (2nd Year) — Accounting</h4>
+              <div class="meta">
+                Soyad Ahamed College Sukanpukur, Bogra — Ongoing
+              </div>
+            </div>
+          </div>
+          <div style="margin-top: 16px">
+            <h3 style="color: var(--accent); margin-bottom: 12px">Projects</h3>
+            <div class="job">
+              <h4>GitHub Portfolio</h4>
+              <div class="meta">
+                Open-source Projects —
+                <a href="https://github.com/hasibul98" target="_blank"
+                  >github.com/hasibul98</a
+                >
+              </div>
+              <p>
+                Maintained 20+ repositories showcasing React, Node.js, and
+                full-stack projects.
+              </p>
+            </div>
+            <div class="job">
+              <h4>Personal Blog</h4>
+              <div class="meta">Gatsby · Markdown</div>
+              <p>
+                Technical blog about web development and tutorials
+                <a
+                  href="https://www.youtube.com/@banglanexushub"
+                  target="_blank"
+                  >(Bangla Nexus Hub)</a
+                >
+                .
+              </p>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
